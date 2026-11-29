@@ -9,7 +9,7 @@
   "hostingPlatform": "PlutoF Biodiversity Platform / IPT",
   "downloadStatus": "uploaded_archive_parsed",
   "importedOccurrenceCount": 43,
-  "statusNote": "The user-supplied gbif_dwca.zip was parsed successfully. 43 ACAM Occurrence core rows and 214 linked extension rows (134 Multimedia, 45 MeasurementOrFact, 35 DNADerivedData) were validated and exported. The repository includes a compact 43-record occurrence index; the downloadable RC2 package contains the full raw fields and extension data.",
+  "statusNote": "The user-supplied gbif_dwca.zip was parsed successfully. 43 ACAM Occurrence core rows and 214 linked extension rows (134 Multimedia, 45 MeasurementOrFact, 35 DNADerivedData) were exported and validated. The reusable repository importer now parses all declared extensions and is covered by passing synthetic-archive CI tests. No coordinates, uncertainties or elevations were inferred.",
   "requiredImportSteps": [
     "Retrieve the DwC-A ZIP and preserve original bytes with retrieval timestamp and checksum.",
     "Inspect meta.xml and extensions to identify occurrence core.",
@@ -23,8 +23,11 @@
     "script": "tools/import_acam_dwca.py",
     "tests": "tests/test_import_acam_dwca.py",
     "instructions": "tools/README-ACAM.md",
+    "parserCoverage": "Occurrence core + Multimedia + MeasurementOrFact + DNADerivedData",
     "parserTestsStatus": "passed_in_github_actions",
-    "note": "The repository importer was unit-tested on synthetic fixtures; the uploaded production DwC-A archive was parsed in the release build workflow and its output is in the RC2 data package."
+    "successfulCiCommit": "f1db7bfb0f366690b8bba29039c07cb1374ca7d4",
+    "successfulCiRunId": 46295802978,
+    "parserTestData": "synthetic archives; production source data remains the separately uploaded and hashed ACAM archive"
   },
   "sourceArchiveFilename": "gbif_dwca.zip (user-uploaded archive)",
   "sourceArchiveSha256": "ed2875d746afb329d381d10830234fd9578906be51b8100e5198bca182cfedce",
