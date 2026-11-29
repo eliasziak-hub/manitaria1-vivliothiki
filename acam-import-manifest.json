@@ -1,0 +1,23 @@
+{
+  "datasetName": "Agricultural University of Athens Mycological Collections (ACAM)",
+  "publisher": "Agricultural University of Athens",
+  "gbifDatasetKey": "6b625ef7-24d6-471b-9f97-b88e43b4b367",
+  "doi": "10.15468/fqkbkf",
+  "license": "CC BY 4.0",
+  "gbifDatasetUrl": "https://www.gbif.org/dataset/6b625ef7-24d6-471b-9f97-b88e43b4b367",
+  "darwinCoreArchiveUrl": "https://s3.hpc.ut.ee/plutof-public/original/3259fcad-fa36-4d5f-ad74-772f7916dc44.zip",
+  "hostingPlatform": "PlutoF Biodiversity Platform / IPT",
+  "registeredOn": "2026-10-15",
+  "downloadStatus": "not_retrieved",
+  "importedOccurrenceCount": 0,
+  "statusNote": "Dataset metadata and public DwC-A endpoint verified; archive bytes could not be retrieved and parsed in this session. No ACAM occurrences have been invented or imported.",
+  "requiredImportSteps": [
+    "Retrieve the DwC-A ZIP and preserve the original bytes with retrieval timestamp and checksum.",
+    "Inspect meta.xml and extension files to identify the occurrence core and extensions.",
+    "Parse occurrence.txt and retain verbatim fields alongside normalized fields.",
+    "Validate occurrenceID, basisOfRecord, scientificName, eventDate, countryCode, coordinates, coordinateUncertaintyInMeters, geodeticDatum, institutionCode, collectionCode and catalogNumber.",
+    "Match existing author-private voucher labels only when an independently verified crosswalk exists.",
+    "Append validated occurrences without overwriting existing literature-backed records."
+  ],
+  "georeferencingPolicy": "Never generate coordinates from a vague locality automatically. Keep decimalLatitude/decimalLongitude and coordinateUncertaintyInMeters null when the source provides no coordinates. Manual georeferencing must cite a gazetteer, protocol, date, and uncertainty."
+}
