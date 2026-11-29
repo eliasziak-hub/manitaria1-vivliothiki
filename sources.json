@@ -1,0 +1,614 @@
+[
+  {
+    "ID": "S001",
+    "Title": "Ευρετήριο Μανιταριών — κατηγορία Βασιδιομύκητες",
+    "Organization": "Μανιταρόφιλοι Ελλάδας",
+    "URL": "https://www.mycohellas.gr/mch/viewindex.asp?cat=2&lttr=%25",
+    "Use in register": "Ονομασίες υποψηφίων taxa στις αλφαβητικές σελίδες 1–40. Η καταχώριση είναι ένδειξη ευρετηρίου, όχι αυτόματα τεκμηριωμένο voucher ή γεωαναφερμένη παρατήρηση.",
+    "License / rights": "Η ιστοσελίδα αναφέρει επιφύλαξη δικαιωμάτων. Χρησιμοποιούνται μόνο σύντομες επιστημονικές ονομασίες ως δεδομένα και παραπομπή· δεν αντιγράφονται περιγραφές ή εικόνες. Να γίνει επιβεβαίωση όρων πριν από εμπορική διάθεση.",
+    "Validation level": "C — secondary specialist index; taxon-by-taxon primary evidence remains pending."
+  },
+  {
+    "ID": "S002",
+    "Title": "Ευρετήριο Μανιταριών — κατηγορία Ασκομύκητες",
+    "Organization": "Μανιταρόφιλοι Ελλάδας",
+    "URL": "https://www.mycohellas.gr/mch/viewindex.asp?cat=1&lttr=%25",
+    "Use in register": "Ονομασίες υποψηφίων taxa στις αλφαβητικές σελίδες 1–13. Η κατηγορία του ευρετηρίου δεν ισοδυναμεί με πλήρη εθνική λίστα.",
+    "License / rights": "Η ιστοσελίδα αναφέρει επιφύλαξη δικαιωμάτων. Χρησιμοποιούνται μόνο σύντομες επιστημονικές ονομασίες ως δεδομένα και παραπομπή· δεν αντιγράφονται περιγραφές ή εικόνες.",
+    "Validation level": "C — secondary specialist index; taxon-by-taxon primary evidence remains pending."
+  },
+  {
+    "ID": "S003",
+    "Title": "A check-list of the Greek macrofungi including hosts and biogeographic distribution: I. Basidiomycotina",
+    "Organization": "Zervakis, G.I.; Dimou, D.; Balis, C. (1998), Mycotaxon 66:273–336",
+    "URL": "https://doi.org/10.5962/p.415468",
+    "Use in register": "Εθνικό ιστορικό πλαίσιο: 811 είδη Basidiomycetes σε 214 γένη και 58 οικογένειες, βάσει βιβλιογραφίας και παρατηρήσεων έως το καλοκαίρι του 1996. Δεν χρησιμοποιήθηκε ως αυτόματο row-level source για κάθε εγγραφή της v0.3.",
+    "License / rights": "Επιστημονική δημοσίευση· απαιτείται σεβασμός πνευματικών δικαιωμάτων για τυχόν επαναχρησιμοποίηση κειμένου/πινάκων.",
+    "Validation level": "Primary scientific checklist, historical nomenclature."
+  },
+  {
+    "ID": "S004",
+    "Title": "Annotated check-list of the Greek macrofungi. II. Ascomycotina",
+    "Organization": "Zervakis, G.; Lizon, P.; Dimou, D.; Polemis, E. (1999), Mycotaxon 72:487–506",
+    "URL": "https://ns.eurekamag.com/research/003/360/003360202.php",
+    "Use in register": "Εθνικό ιστορικό πλαίσιο: 185 είδη και ενδοειδικά taxa σε 102 γένη. Δεν χρησιμοποιήθηκε ως αυτόματο row-level source για κάθε εγγραφή της v0.3.",
+    "License / rights": "Επιστημονική δημοσίευση· δεν επαναχρησιμοποιείται πρωτότυπο κείμενο.",
+    "Validation level": "Primary scientific checklist, historical nomenclature."
+  },
+  {
+    "ID": "S005",
+    "Title": "Mycodiversity studies in selected ecosystems of Greece: IV. Macrofungi from Abies cephalonica forests and other intermixed tree species (Oxya Mt., central Greece)",
+    "Organization": "Dimou, D.M.; Zervakis, G.I.; Polemis, E. (2008), Mycotaxon 104:39–42",
+    "URL": "https://www.mycotaxon.com/resources/checklists/dimou-v104-checklist.pdf",
+    "Use in register": "Περιφερειακό/οικοσυστημικό πλαίσιο: εννεαετής απογραφή στο όρος Οξυά με 358 taxa σε 149 γένη, 98 νέα για την Ελλάδα.",
+    "License / rights": "Επιστημονική δημοσίευση· αναφορά/παραπομπή, όχι αναπαραγωγή κειμένου.",
+    "Validation level": "Primary regional inventory."
+  },
+  {
+    "ID": "S006",
+    "Title": "The Diversity of the Genus Tuber in Greece—A New Species to Science in the Maculatum Clade and Seven First National Records",
+    "Organization": "Daskalopoulos et al. (2025), Journal of Fungi 11(5):358",
+    "URL": "https://www.mdpi.com/2309-608X/11/5/358",
+    "Use in register": "Σύγχρονο παράδειγμα μοριακής ταξινομικής επικαιροποίησης του γένους Tuber στην Ελλάδα.",
+    "License / rights": "Ελέγχεται η άδεια της συγκεκριμένης δημοσίευσης πριν από επαναχρησιμοποίηση εικόνων/πινάκων.",
+    "Validation level": "Recent peer-reviewed molecular study."
+  },
+  {
+    "ID": "S007",
+    "Title": "GBIF occurrence records for fungi in Greece (January 2026 summary)",
+    "Organization": "Global Biodiversity Information Facility",
+    "URL": "https://www.gbif.org/",
+    "Use in register": "Πλαίσιο διαθεσιμότητας occurrence data. Οι αριθμοί occurrences δεν ισοδυναμούν με μοναδικά είδη.",
+    "License / rights": "Έλεγχος άδειας σε επίπεδο dataset και occurrence πριν από χρήση.",
+    "Validation level": "Aggregated biodiversity infrastructure."
+  },
+  {
+    "ID": "S008",
+    "Title": "ACAM — Agricultural University of Athens Mycological Collection",
+    "Organization": "Agricultural University of Athens / GBIF",
+    "URL": "https://www.gbif.org/dataset/6b625ef7-24d6-471b-9f97-b88e43b4b367",
+    "Use in register": "Πιθανή πηγή δειγμάτων και occurrence records για επόμενη φάση· άδεια dataset CC BY 4.0.",
+    "License / rights": "CC BY 4.0 at dataset level; verify individual records and media terms.",
+    "Validation level": "Voucher-backed collection dataset."
+  },
+  {
+    "ID": "S009",
+    "Title": "28 Βωλιτοειδή της Ελλάδας / 28 Boletaceae of Greece (poster, 2023)",
+    "Organization": "Μανιταρόφιλοι Ελλάδας · Γιώργος Κωνσταντινίδης · Περιφερειακή Ενότητα Γρεβενών",
+    "URL": "https://blogs.sch.gr/4dimgrev/files/2024/03/%CE%93%CF%81%CE%B5%CE%B2%CE%B5%CE%BD%CE%AC-%CE%9C%CE%B1%CE%BD%CE%B9%CF%84%CE%AC%CF%81ια-%CE%91%CF%80%CE%BF%CE%BA%CF%81%CE%B9%CE%AD%CF%82-2024.pdf",
+    "Use in register": "Παρέχει κατάλογο 28 Boletaceae που παρουσιάζονται ως taxa της Ελλάδας και ελληνικές ονομασίες. Δεν δίνει ανά taxon voucher/συντεταγμένες. Η λεζάντα αναφέρει φωτογράφους και παραχώρηση φωτογραφιών· δεν τεκμηριώνει γενική άδεια αναδημοσίευσης.",
+    "License / rights": "Χρησιμοποιούνται μόνο επιστημονικές ονομασίες και παραπομπή. Να μη ληφθούν/αναδημοσιευθούν εικόνες από το PDF χωρίς ξεχωριστή άδεια των δημιουργών/δικαιούχων.",
+    "Validation level": "B — εθνική εξειδικευμένη αφίσα/κατάλογος· χρήσιμη ένδειξη παρουσίας, όχι voucher-backed row-level occurrence."
+  },
+  {
+    "ID": "S010",
+    "Title": "Πόρισμα Ομάδας Εργασίας για το νομοθετικό πλαίσιο διαχείρισης και πιστοποίησης των αυτοφυών εδώδιμων μανιταριών της Ελλάδας (2019)",
+    "Organization": "Υπουργείο Περιβάλλοντος και Ενέργειας / Ομάδα Εργασίας",
+    "URL": "https://ypen.gov.gr/wp-content/uploads/legacy/Files/Dash/Ethniki%20Strathgiki/Yliko%20Ethnikis%20Strathgikis/20200409_teliko_porisma_manitaria_2019_19_09.pdf",
+    "Use in register": "Οι πίνακες 2–5 παρέχουν εθνικό πλαίσιο για δημοφιλή ΑΕΜ, είδη εμπορικού ενδιαφέροντος και δηλητηριώδη είδη. Ο πίνακας 5 περιλαμβάνει Boletus aereus, B. edulis, B. pinophilus, B. reticulatus. Ο πίνακας 4 επισημαίνει B. pinophilus και Butyriboletus regius ως κατά τόπους δημοφιλή με ανάγκη εξέτασης μέτρων περιορισμού/προστασίας· η υποσημείωση δεν τα χαρακτηρίζει νομικά προστατευόμενα.",
+    "License / rights": "Επίσημο δημόσιο έγγραφο· παράθεση σύντομων στοιχείων/πινάκων με πλήρη αναφορά και σεβασμό στους όρους του εγγράφου.",
+    "Validation level": "B — εθνικό έγγραφο ομάδας εργασίας με αναφορές σε μη δημοσιευμένα δεδομένα πεδίου· δεν αντικαθιστά ισχύουσα νομοθεσία ή ατομική ταυτοποίηση."
+  },
+  {
+    "ID": "S011",
+    "Title": "Morphological and molecular re-assessment of European and Levantine species of the genus Hortiboletus (Boletaceae)",
+    "Organization": "Biketova et al. (2025), IMA Fungus 16:e144731, DOI 10.3897/imafungus.16.144731",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12179652/",
+    "Use in register": "Πρωτογενής πολυγονιδιακή/μορφολογική αναθεώρηση του Hortiboletus με ITS, LSU, tef1-α και rpb2. Περιλαμβάνει voucher-backed ελληνικό υλικό για H. rubellus και H. engelii και δεδομένα μορφολογίας, οικολογίας και φαινολογίας.",
+    "License / rights": "Το άρθρο διατίθεται με άδεια Creative Commons Attribution 4.0 (CC BY 4.0). Για επαναχρησιμοποίηση σχημάτων/εικόνων απαιτείται ακριβής αναφορά δημιουργών, άρθρου, DOI και άδειας.",
+    "Validation level": "A — peer-reviewed molecular and morphological reassessment; voucher-based Greek occurrences."
+  },
+  {
+    "ID": "S012",
+    "Title": "Species Fungorum / Index Fungorum — ονοματολογικοί έλεγχοι Boletaceae",
+    "Organization": "Royal Botanic Gardens, Kew · Species Fungorum / Index Fungorum",
+    "URL": "https://www.speciesfungorum.org/",
+    "Use in register": "Έλεγχος αποδεκτών ονομάτων και συνωνύμων για Boletaceae. Οι συγκεκριμένες αντιστοιχίσεις που εφαρμόστηκαν στο παρόν cohort παρατίθενται στα Synonyms / nomenclatural notes κάθε εγγραφής.",
+    "License / rights": "Ονοματολογικά δεδομένα με αναφορά στη βάση και ημερομηνία ανάκτησης 2026-11-29. Η βάση σημειώνει ότι ενδέχεται να υπάρχουν καθυστερήσεις/σφάλματα.",
+    "Validation level": "Taxonomic backbone; name acceptance is not evidence of Greek occurrence."
+  },
+  {
+    "ID": "S013",
+    "Title": "Boletus aereus Bull. — species profile",
+    "Organization": "Μανιταρόφιλοι Ελλάδας / Greek Mushroom Society",
+    "URL": "https://www.mycohellas.gr/mch/viewarticle.asp?a=1208",
+    "Use in register": "Ελληνική εξειδικευμένη καρτέλα με μορφολογία, ενδιαίτημα και εποχικότητα. Η ίδια παραπέμπει σε αδημοσίευτο αρχείο ειδικού για Boletales· αξιοποιείται ως δευτερογενές συμπληρωματικό προφίλ, όχι ως ανεξάρτητη peer-reviewed μελέτη.",
+    "License / rights": "Δεν θεωρείται ότι η φωτογραφία/περιγραφή είναι ελεύθερη για αναδημοσίευση. Απαιτείται άδεια.",
+    "Validation level": "B/C — ελληνική εξειδικευμένη καρτέλα με αναφορά σε αδημοσίευτες σημειώσεις."
+  },
+  {
+    "ID": "S014",
+    "Title": "Boletaceae profiles — Mycohellas (selected records)",
+    "Organization": "Μανιταρόφιλοι Ελλάδας / Greek Mushroom Society",
+    "URL": "https://www.mycohellas.gr/mch/viewindex.asp?cat=2&lttr=%25",
+    "Use in register": "Συμπληρωματικές εξειδικευμένες καρτέλες για επιλεγμένα Boletaceae (π.χ. Boletus caucasicus, B. declivitatum, B. ferrugineus, B. flavosanguineus, B. fragrans). Περιλαμβάνουν αναφορές σε αδημοσίευτα αρχεία/παρατηρήσεις, επομένως καταχωρούνται ως δευτερογενές υλικό.",
+    "License / rights": "Οι εικόνες και περιγραφές παραμένουν στα δικαιώματα των αντίστοιχων δημιουργών/δικαιούχων. Δεν αναδημοσιεύονται χωρίς άδεια.",
+    "Validation level": "C — secondary expert profiles; taxon-specific evidence and licenses must be checked."
+  },
+  {
+    "ID": "S015",
+    "Title": "Amanita caesarea (Scop.) Pers. — ελληνική εξειδικευμένη καρτέλα",
+    "Organization": "Μανιταρόφιλοι Ελλάδας / Greek Mushroom Society",
+    "URL": "https://www.mycohellas.gr/mch/viewarticle.asp?a=874",
+    "Use in register": "Ελληνική μορφολογία, εποχικότητα και ενδιαίτημα του A. caesarea. Το περιεχόμενο δηλώνει ότι βασίζεται σε μέρος σε αδημοσίευτες σημειώσεις ειδικού· δεν είναι ανεξάρτητη peer-reviewed ταυτοποίηση. Διασταυρώνεται με Dimou et al. (2008) για ελληνική τοπική καταγραφή.",
+    "License / rights": "Η εικόνα/περιγραφή δεν θεωρείται ελεύθερη για αναδημοσίευση· χρησιμοποιούνται επιστημονικά ονόματα, σύντομες σημειώσεις και παραπομπή. Απαιτείται άδεια για media.",
+    "Validation level": "B/C — ελληνική δευτερογενής εξειδικευμένη καρτέλα; δεν αποτελεί πιστοποίηση κατανάλωσης."
+  },
+  {
+    "ID": "S016",
+    "Title": "Amanita phalloides (Vaill. ex Fr.) Link — ελληνική εξειδικευμένη καρτέλα",
+    "Organization": "Μανιταρόφιλοι Ελλάδας / Greek Mushroom Society",
+    "URL": "https://www.mycohellas.gr/mch/viewarticle.asp?a=1712",
+    "Use in register": "Ελληνική καρτέλα με μορφολογία, περίοδο και ενδιαιτήματα· παραπέμπει εν μέρει σε αδημοσίευτο αρχείο ειδικού. Χρησιμοποιείται συμπληρωματικά με το εθνικό τεχνικό πόρισμα και τη μεσογειακή αναθεώρηση Phalloideae.",
+    "License / rights": "Δεν αναδημοσιεύονται φωτογραφίες ή εκτεταμένο κείμενο χωρίς άδεια.",
+    "Validation level": "B/C — ελληνική εξειδικευμένη καρτέλα; ταξινομία/τοξικότητα διασταυρώνονται με peer-reviewed review."
+  },
+  {
+    "ID": "S017",
+    "Title": "Amanita verna (Bull.) Lam. — ελληνική εξειδικευμένη καρτέλα",
+    "Organization": "Μανιταρόφιλοι Ελλάδας / Greek Mushroom Society",
+    "URL": "https://www.mycohellas.gr/mch/viewarticle.asp?a=899",
+    "Use in register": "Ελληνικά μορφολογικά/οικολογικά στοιχεία και αναφορές καταγραφών. Η καρτέλα περιέχει παλαιές και νεότερες σημειώσεις που δεν είναι πλήρως συνεπείς για αντίδραση KOH· δεν λαμβάνεται ως τελική ταξινομική διάκριση. Διασταυρώνεται με Alvarado et al. (2022).",
+    "License / rights": "Δεν αναδημοσιεύονται εικόνες/κείμενα χωρίς άδεια.",
+    "Validation level": "B/C — ειδική δευτερογενής πηγή με taxonomic caveat."
+  },
+  {
+    "ID": "S018",
+    "Title": "Amanita pantherina (DC.) Krombh. — ελληνική εξειδικευμένη καρτέλα",
+    "Organization": "Μανιταρόφιλοι Ελλάδας / Greek Mushroom Society",
+    "URL": "https://www.mycohellas.gr/mch/viewarticle.asp?a=872",
+    "Use in register": "Ελληνική περιγραφή καπέλου, ελασμάτων, δαχτυλιδιού, βάσης, ενδιαιτήματος και εποχικότητας. Η πηγή αναφέρει αδημοσίευτο αρχείο ειδικού· διασταυρώνεται με YPEN και κλινική βιβλιογραφία.",
+    "License / rights": "Δεν αναδημοσιεύονται φωτογραφίες/κείμενα χωρίς άδεια.",
+    "Validation level": "B/C — ελληνική εξειδικευμένη καρτέλα; τοξικολογία διασταυρώνεται με peer-reviewed κλινική μελέτη."
+  },
+  {
+    "ID": "S019",
+    "Title": "Amanita muscaria var. muscaria (L.) Lam. — ελληνική εξειδικευμένη καρτέλα",
+    "Organization": "Μανιταρόφιλοι Ελλάδας / Greek Mushroom Society",
+    "URL": "https://www.mycohellas.gr/mch/viewarticle.asp?a=342",
+    "Use in register": "Ελληνική μορφολογία, δασικό ενδιαίτημα, εποχικότητα και καταχώριση ως τοξικό. Διασταύρωση με YPEN, ανασκοπήσεις και κλινική βιβλιογραφία για ibotenic acid/muscimol.",
+    "License / rights": "Δεν αναδημοσιεύονται εικόνες/κείμενα χωρίς άδεια.",
+    "Validation level": "B/C — ελληνική ειδική καρτέλα; τοξικολογία A."
+  },
+  {
+    "ID": "S020",
+    "Title": "Amanita proxima Dumée — ελληνική εξειδικευμένη καρτέλα",
+    "Organization": "Μανιταρόφιλοι Ελλάδας / Greek Mushroom Society",
+    "URL": "https://www.mycohellas.gr/mch/viewarticle.asp?a=1717",
+    "Use in register": "Ελληνική μορφολογία, εποχικότητα, ενδιαιτήματα και ομοιότητα με A. ovoidea. Η τοξικότητα διασταυρώνεται με κλινικές δημοσιεύσεις οξείας νεφρικής ανεπάρκειας.",
+    "License / rights": "Δεν αναδημοσιεύονται εικόνες/κείμενα χωρίς άδεια.",
+    "Validation level": "B/C — ελληνική εξειδικευμένη καρτέλα; τοξικολογία A."
+  },
+  {
+    "ID": "S021",
+    "Title": "Πόρισμα Ομάδας Εργασίας για τα αυτοφυή εδώδιμα μανιτάρια της Ελλάδας (2019) — Πίνακας 7",
+    "Organization": "Υπουργείο Περιβάλλοντος και Ενέργειας / Ομάδα Εργασίας",
+    "URL": "https://ypen.gov.gr/wp-content/uploads/legacy/Files/Dash/Ethniki%20Strathgiki/Yliko%20Ethnikis%20Strathgikis/20200409_teliko_porisma_manitaria_2019_19_09.pdf",
+    "Use in register": "Ο Πίνακας 7 (έντυπη σελίδα 54, PDF page 54 κατά την απόδοση) καταγράφει 60 αυτοφυείς δηλητηριώδεις μύκητες. Περιλαμβάνει Amanita decipiens, A. muscaria, A. pantherina, A. phalloides, A. proxima, A. strobiliformis, A. verna και A. virosa, με ελληνικές ονομασίες. Είναι τεχνικό πόρισμα ομάδας εργασίας του 2019, όχι αυτοτελής ισχυρισμός ότι κάθε taxon είναι σήμερα νομικά προστατευόμενο ή ότι περιγράφεται η ακριβής τοξίνη/βαρύτητά του.",
+    "License / rights": "Δημόσιο τεχνικό έγγραφο· χρησιμοποιούνται σύντομες καταχωρίσεις με πλήρη παραπομπή. Το screenshot/πίνακας δεν αναδημοσιεύεται στην εφαρμογή.",
+    "Validation level": "B — εθνικό τεχνικό/διοικητικό έγγραφο για classification warning· όχι species-specific peer-reviewed toxicology."
+  },
+  {
+    "ID": "S022",
+    "Title": "Mycodiversity studies in selected ecosystems of Greece: IV. Macrofungi from Abies cephalonica forests and other intermixed tree species (Oxya Mt., central Greece)",
+    "Organization": "Dimou, D.M.; Zervakis, G.I.; Polemis, E. (2008), Mycotaxon 104:39–42. DOI 10.5962/p.414376",
+    "URL": "https://doi.org/10.5962/p.414376",
+    "Use in register": "Εννεαετής πρωτογενής απογραφή στο όρος Οξυά (κεντρική Ελλάδα): 358 taxa μακρομυκήτων, 98 νέα για την Ελλάδα. Περιλαμβάνει τοπικές εγγραφές Amanita virosa, A. caesarea, A. citrina, A. muscaria, A. pantherina, A. rubescens, A. franchetii, A. fulva, A. gemmata και A. spissa. Για A. virosa αναφέρει μία συλλογή Οκτώβριο 1998 σε οπωρώνα Castanea sativa και ότι δεν είναι κοινή στην Ελλάδα.",
+    "License / rights": "Χρησιμοποιείται ως βιβλιογραφική/occurrence παραπομπή. Δεν αναδημοσιεύονται φωτογραφίες/πίνακες χωρίς έλεγχο δικαιωμάτων.",
+    "Validation level": "A — peer-reviewed πρωτογενής ελληνική περιφερειακή απογραφή· voucher-level IDs πρέπει να αντιστοιχιστούν πριν από τελική βάση."
+  },
+  {
+    "ID": "S023",
+    "Title": "Amanita Section Phalloideae Species in the Mediterranean Basin: Destroying Angels Reviewed",
+    "Organization": "Alvarado, P. et al. (2022), Biology 11(5):770. DOI 10.3390/biology11050770",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9138314/",
+    "Use in register": "Μορφολογική, φυλογενετική και τοξικοχημική αναθεώρηση των μεσογειακών/ευρωπαϊκών λευκών θανατηφόρων Amanita. Διακρίνει A. phalloides, A. verna, A. virosa, A. amerivirosa και A. vidua· αντιμετωπίζει A. decipiens ως συνώνυμο του A. verna και A. virosa var. levipes ως συνώνυμο του A. amerivirosa. Αναφέρει amatoxins και phallotoxins στα μεσογειακά είδη της sect. Phalloideae.",
+    "License / rights": "Η δημοσίευση είναι ανοικτής πρόσβασης· για αναπαραγωγή σχημάτων/εικόνων ακολουθείται η συγκεκριμένη άδεια και απαιτείται πλήρης attribution. Η εφαρμογή σε αυτή τη φάση δεν αντιγράφει εικόνες.",
+    "Validation level": "A — peer-reviewed molecular/phylogenetic and toxin-chemistry review."
+  },
+  {
+    "ID": "S024",
+    "Title": "Amatoxin Mushroom Toxicity — StatPearls",
+    "Organization": "Horowitz, B.Z.; Moss, M.J. (updated 2023-06-26), NCBI Bookshelf",
+    "URL": "https://www.ncbi.nlm.nih.gov/books/NBK431052/",
+    "Use in register": "Κλινική ανασκόπηση για amatoxin poisoning: είδη που περιέχουν amatoxins, καθυστερημένη έναρξη γαστρεντερικών συμπτωμάτων, ηπατική/νεφρική βλάβη και ανάγκη άμεσης κλινικής/τοξικολογικής εκτίμησης.",
+    "License / rights": "Χρησιμοποιείται για σύντομη επιστημονική περίληψη και παραπομπή· όχι αναπαραγωγή κειμένου.",
+    "Validation level": "A — clinical reference review."
+  },
+  {
+    "ID": "S025",
+    "Title": "Amanita muscaria: chemistry, biology, toxicology, and ethnomycology",
+    "Organization": "Michelot, D.; Melendez-Howell, L.M. (2003), Mycological Research 107(2):131–146. PMID 12747324",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12747324/",
+    "Use in register": "Ανασκόπηση χημείας/τοξικολογίας της A. muscaria· αναφέρει ibotenic acid και muscimol ως ενεργά συστατικά και το pantherina syndrome.",
+    "License / rights": "Βιβλιογραφική παραπομπή/σύντομη περίληψη· δεν αναπαράγεται κείμενο/εικόνα.",
+    "Validation level": "A — peer-reviewed review."
+  },
+  {
+    "ID": "S026",
+    "Title": "Amanita muscaria and Amanita pantherina poisoning: two syndromes",
+    "Organization": "Vendramin, A.; Brvar, M. (2014), Toxicon 90:269–272. PMID 25173077",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25173077/",
+    "Use in register": "Κλινική αναδρομική μελέτη που περιγράφει διαφοροποίηση κλινικών εκδηλώσεων μεταξύ δηλητηριάσεων A. muscaria και A. pantherina· σχετίζει τα συμπτώματα με ibotenic acid/muscimol.",
+    "License / rights": "Βιβλιογραφική παραπομπή/σύντομη περίληψη· δεν αναπαράγεται κείμενο/πίνακας.",
+    "Validation level": "A — peer-reviewed clinical study."
+  },
+  {
+    "ID": "S027",
+    "Title": "Amanita proxima poisoning: a new cause of acute renal insufficiency",
+    "Organization": "Leray, H. et al. (1994), Néphrologie 15(3):197–199. PMID 7969711",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7969711/",
+    "Use in register": "Περιγράφει πέντε δηλητηριάσεις A. proxima με γαστρεντερικά συμπτώματα, κυτταρολυτική ηπατίτιδα και οξεία νεφρική ανεπάρκεια· τέσσερις χρειάστηκαν προσωρινή αιμοκάθαρση.",
+    "License / rights": "Χρησιμοποιείται ως βιβλιογραφική αναφορά και σύντομη περίληψη.",
+    "Validation level": "A — peer-reviewed clinical case series."
+  },
+  {
+    "ID": "S028",
+    "Title": "Identification Criteria — Amanita",
+    "Organization": "Fondation Miron-Royer Inc.",
+    "URL": "https://www.fondationmironroyer.com/en/identification/amanita/information/identification-criteria",
+    "Use in register": "Γενική εκπαιδευτική επισκόπηση που τονίζει τη δυσκολία αναγνώρισης Amanita και τη σημασία συνδυασμού γνωρισμάτων, πλήρους βάσης/βόλβας και ενίοτε χημικών/μικροσκοπικών εξετάσεων. Χρησιμοποιείται μόνο για μεθοδολογική προειδοποίηση, όχι ως ελληνική occurrence source.",
+    "License / rights": "Δεν αναδημοσιεύονται κείμενα/εικόνες· μόνο σύντομη παραπομπή και μεθοδολογική σύνθεση.",
+    "Validation level": "C — secondary educational reference; not Greek species occurrence data."
+  },
+  {
+    "ID": "S029",
+    "Title": "Mycodiversity studies in selected ecosystems of Greece: 5. Basidiomycetes associated with woods dominated by Castanea sativa (Nafpactia Mts., central Greece)",
+    "Organization": "Polemis E., Dimou D.M., Pountzas L., Tzanoudakis D. & Zervakis G.I. (2011), Mycotaxon 115.",
+    "URL": "https://www.mycotaxon.com/resources/checklists/Polemis-v115-checklist.pdf",
+    "Use in register": "Ελληνική περιφερειακή απογραφή Βασιδιομυκήτων σε δάση καστανιάς/κεφαλληνιακής ελάτης στη Ναυπακτία. Παρέχει συγκεκριμένους μήνες καρποφορίας, οικοτόπους, ξενιστές και μορφολογικά/μικροσκοπικά γνωρίσματα για επιλεγμένα Russula και Lactarius.",
+    "License / rights": "Χρησιμοποιούνται βιβλιογραφικές αναφορές και συνοπτικές παραφράσεις. Δεν αναδημοσιεύονται φωτογραφίες ή πίνακες. Απαιτείται ξεχωριστή άδεια για τυχόν εικόνες.",
+    "Validation level": "B — peer-reviewed περιφερειακή μελέτη με περιγραφές και αναφορές ελληνικών ενδιαιτημάτων."
+  },
+  {
+    "ID": "S030",
+    "Title": "DNA-based species identification of Greek macromycetes",
+    "Organization": "Lagiotis G., Topalidou E., Bosmali I., Osathanunkul M. & Madesis P. (2021), Current Research in Environmental & Applied Mycology 11(1):373–390. DOI: 10.5943/cream/11/1/28.",
+    "URL": "https://www.creamjournal.org/pdf/CREAM_11_1_28.pdf",
+    "Use in register": "Πίνακας 1 με δείγματα από ερμπάριο FRI και αλληλουχίες ITS / ενίοτε nrLSU για ελληνικά μακρομύκητα, συμπεριλαμβανομένων Russula, Lactarius και Lactifluus. Τα σύμβολα † δηλώνουν αλληλουχίες αναφοράς από GenBank και όχι ελληνικό voucher· δεν χρησιμοποιήθηκαν ως ελληνικά δείγματα.",
+    "License / rights": "Χρησιμοποιούνται ονόματα taxa, κωδικοί ερμπαρίου και accession numbers ως επιστημονικά μεταδεδομένα. Δεν αναδημοσιεύονται εικόνες/κείμενα του άρθρου.",
+    "Validation level": "A — peer-reviewed DNA barcoding με voucher / accession για τα συγκεκριμένα taxa."
+  },
+  {
+    "ID": "S031",
+    "Title": "Εκτομυκορριζικοί μύκητες του γένους Lactarius Pers. στην Ελλάδα",
+    "Organization": "Triantafyllou M. (2012; αποθετήριο 2013), Μεταπτυχιακή διατριβή, Γεωπονικό Πανεπιστήμιο Αθηνών.",
+    "URL": "https://kalligeneia.aua.gr/files/874f01a1-b71c-4e12-9ab6-827db3f080e2/download/Triantafullou_M.pdf",
+    "Use in register": "Μελέτη 149 δειγμάτων Lactarius, διάκριση ελληνικού υλικού από δείγματα αλλοδαπών ερμπαρίων, μικροσκοπική/μακροσκοπική επανεξέταση και ITS για επιλεγμένα taxa. Παρέχει ελληνικές περιοχές, φυτά-ξενιστές, κωδικούς δειγμάτων και αναταυτοποιήσεις.",
+    "License / rights": "Χρησιμοποιούνται αναφορές, κωδικοί δειγμάτων και σύντομες επιστημονικές παραφράσεις. Οι φωτογραφίες της διατριβής δεν αναπαράγονται· δικαιώματα χρήσης μη επαληθευμένα.",
+    "Validation level": "B — ακαδημαϊκή διατριβή με συλλογές/ερμπάριο, μορφολογικό και επιλεγμένο μοριακό έλεγχο."
+  },
+  {
+    "ID": "S032",
+    "Title": "Seven interesting basidiomycetes recorded in Greece for the first time",
+    "Organization": "Kaounas V., Konstantinidis G., Sofronis D., Gkikas M. & Kottis L. (2016), Mycologia Montenegrina XIX:97–112.",
+    "URL": "https://www.sbco.fr/pdf/MycolMontenXIX.pdf",
+    "Use in register": "Περιγραφή πρώτης ελληνικής αναφοράς του Lactarius mediterraneensis από την Κερατέα Αττικής (16-12-2012), με δείγμα DS945, ενδιαίτημα maquis και μορφολογικά/μικροσκοπικά γνωρίσματα.",
+    "License / rights": "Χρησιμοποιείται η επιστημονική περιγραφή σε παράφραση και τα μεταδεδομένα δείγματος. Δεν ενσωματώνονται οι φωτογραφίες του άρθρου.",
+    "Validation level": "B — peer-reviewed taxonomic note με ελληνικό δείγμα, τοποθεσία και περιγραφή."
+  },
+  {
+    "ID": "S033",
+    "Title": "Basidiomycetes Associated with Alnus glutinosa Habitats in Andros Island (Cyclades, Greece)",
+    "Organization": "Polemis E., Fryssouli V., Daskalopoulos V. & Zervakis G.I. (2020), Diversity 12(6):232. DOI: 10.3390/d12060232.",
+    "URL": "https://www.mdpi.com/1424-2818/12/6/232",
+    "Use in register": "Peer-reviewed απογραφή σε ενδιαιτήματα Alnus glutinosa στην Άνδρο. Περιλαμβάνει voucher/ITS για Lactarius obscuratus και Russula pumila, τοποθεσίες, ημερομηνίες και ταξινομική συζήτηση.",
+    "License / rights": "Το άρθρο είναι ανοικτής πρόσβασης, αλλά οι εικόνες/συμπληρωματικά δεδομένα έχουν δικούς τους όρους. Δεν αναδημοσιεύονται εικόνες· για εικόνες απαιτείται έλεγχος άδειας και απόδοσης.",
+    "Validation level": "A — peer-reviewed, specimen-backed, με ITS accessions."
+  },
+  {
+    "ID": "S034",
+    "Title": "Προκαταρκτικά αποτελέσματα μελέτης της ποικιλότητας μακρομυκήτων σε μεσογειακά ενδιαιτήματα της Ανατολικής Κρήτης",
+    "Organization": "Polemis E., Fryssouli V., Mari I., Adamcik S., Caboň M. & Zervakis G.I. (2018), Book of Abstracts HELECOS 9, Ηράκλειο.",
+    "URL": "https://www.fdparnonas.gr/wp-content/uploads/2016/08/Book-of-abstracts-HELECOS9_Sel-140_146.pdf",
+    "Use in register": "Προκαταρκτική ανακοίνωση που αναφέρει τις Russula juniperina και R. pelargonia ως πρώτες αναφορές για την Ελλάδα, στο πλαίσιο δειγματοληψίας 250 δειγμάτων από μεσογειακά ενδιαιτήματα Ηρακλείου και Λασιθίου.",
+    "License / rights": "Χρησιμοποιείται μόνο ως βιβλιογραφική/προκαταρκτική αναφορά. Δεν χρησιμοποιούνται φωτογραφίες.",
+    "Validation level": "C — προκαταρκτική περίληψη συνεδρίου, χωρίς voucher/accession ανά είδος στο συγκεκριμένο απόσπασμα."
+  },
+  {
+    "ID": "S035",
+    "Title": "Species Fungorum name record: Lactifluus piperatus",
+    "Organization": "Species Fungorum, Record ID 174964.",
+    "URL": "https://www.speciesfungorum.org/names/NamesRecord.asp?RecordId=174964",
+    "Use in register": "Ονοματολογικός έλεγχος συνδυασμού Lactarius piperatus → Lactifluus piperatus.",
+    "License / rights": "Χρησιμοποιείται μόνο ονοματολογικό μεταδεδομένο και σύνδεσμος.",
+    "Validation level": "A — taxonomic nomenclatural database."
+  },
+  {
+    "ID": "S036",
+    "Title": "Species Fungorum name record: Lactifluus volemus",
+    "Organization": "Species Fungorum, Record ID 231293.",
+    "URL": "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=231293",
+    "Use in register": "Ονοματολογικός έλεγχος συνδυασμού Lactarius volemus → Lactifluus volemus.",
+    "License / rights": "Χρησιμοποιείται μόνο ονοματολογικό μεταδεδομένο και σύνδεσμος.",
+    "Validation level": "A — taxonomic nomenclatural database."
+  },
+  {
+    "ID": "S037",
+    "Title": "Index Fungorum name record: Lactifluus vellereus",
+    "Organization": "Index Fungorum, Record ID 200908.",
+    "URL": "https://www.indexfungorum.org/Names/namesrecord.asp?RecordID=200908",
+    "Use in register": "Ονοματολογικός έλεγχος συνδυασμού Lactarius vellereus → Lactifluus vellereus.",
+    "License / rights": "Χρησιμοποιείται μόνο ονοματολογικό μεταδεδομένο και σύνδεσμος.",
+    "Validation level": "A — taxonomic nomenclatural database."
+  },
+  {
+    "ID": "S038",
+    "Title": "Species Fungorum / Index Fungorum — ονοματολογικός έλεγχος Cantharellaceae και συγγενών taxa",
+    "Organization": "Species Fungorum; Index Fungorum; MycoBank",
+    "URL": "https://www.speciesfungorum.org/",
+    "Use in register": "Διασταύρωση αποδεκτών συνδυασμών και συνωνύμων για Cantharellus, Craterellus και Gomphus. Για το C. cinereus καταγράφεται ασυμφωνία μεταξύ Index Fungorum/Species Fungorum και MycoBank· απαιτείται διατήρηση του crosswalk και όχι σιωπηρή επιλογή.",
+    "License / rights": "Χρησιμοποιούνται επιστημονικά ονόματα, ονοματολογικές σχέσεις και σύνδεσμοι ως στοιχεία τεκμηρίωσης. Δεν αναπαράγεται προστατευμένο περιεχόμενο.",
+    "Validation level": "A/B — nomenclatural databases; database-level disagreement explicitly retained."
+  },
+  {
+    "ID": "S039",
+    "Title": "Status in Europe — 33 threatened fungi (European conservation report)",
+    "Organization": "Council of Europe / European Council for Conservation of Fungi",
+    "URL": "https://rm.coe.int/168074686e",
+    "Use in register": "Ιστορική ευρωπαϊκή αποτύπωση για το Craterellus melanoxeros: 17 χώρες, 398 θέσεις, καταχώριση σε Red Lists 9 χωρών και δύο ελληνικές θέσεις στον παλαιό πίνακα. Δεν αποτελεί από μόνη της σημερινή εθνική νομική αξιολόγηση της Ελλάδας.",
+    "License / rights": "Χρήση μόνο των συνοπτικών επιστημονικών δεδομένων και της βιβλιογραφικής παραπομπής. Δεν επαναχρησιμοποιούνται φωτογραφίες ή χάρτες.",
+    "Validation level": "B — ευρωπαϊκή έκθεση/ιστορική αποτύπωση· να επαληθευτεί με νεότερη εθνική αξιολόγηση."
+  },
+  {
+    "ID": "S040",
+    "Title": "XIX Congress of European Mycologists 2023 — Kefalonia field survey abstract",
+    "Organization": "XIX Congress of European Mycologists",
+    "URL": "https://fmach.iris.pri.cineca.it/retrieve/2c70aab0-935c-457b-a3e5-1eea54ecb78e/2023%20Longa%20121.pdf",
+    "Use in register": "Περίληψη για 16 εξορμήσεις σε 16 θέσεις στην Κεφαλονιά (2012–2020), με περισσότερα από 700 δείγματα. Αναφέρει Cantharellus alborufescens ως είδος με πολύ λίγες αναφορές σε εθνικό επίπεδο, χωρίς συγκεκριμένη θέση ή voucher στο προσβάσιμο κείμενο.",
+    "License / rights": "Χρήση μόνο για επιστημονική περίληψη/παραπομπή· δεν εξάγονται ή αναδημοσιεύονται εικόνες.",
+    "Validation level": "C — περίληψη συνεδρίου· απουσιάζει συγκεκριμένο voucher/τοπωνύμιο για το taxon."
+  },
+  {
+    "ID": "S041",
+    "Title": "Μανιταρόφιλοι Ελλάδας — εξειδικευμένες καρτέλες Cantharellus / Craterellus",
+    "Organization": "Μανιταρόφιλοι Ελλάδας; ειδικό αρχείο Γ. Κωνσταντινίδη",
+    "URL": "https://www.mycohellas.gr/",
+    "Use in register": "Δευτερογενείς καρτέλες μορφολογίας, εποχικότητας και ενδιαιτημάτων για C. amethysteus, C. cibarius, C. cinereus, C. ferruginascens, C. friesii, C. ianthinoxanthus και C. melanoxeros. Σε αρκετές καρτέλες δηλώνεται ότι το περιεχόμενο προέρχεται από αδημοσίευτο ειδικό αρχείο· δεν θεωρείται πρωτογενές voucher.",
+    "License / rights": "Η ιστοσελίδα αναφέρει © All Rights Reserved. Δεν αντιγράφονται φωτογραφίες ή εκτενείς περιγραφές. Χρήση σύντομων επιστημονικών δεδομένων με σύνδεσμο· για οποιαδήποτε εικόνα απαιτείται γραπτή άδεια.",
+    "Validation level": "C — δευτερογενείς εξειδικευμένες καρτέλες· χρήσιμες για περιγραφή, όχι αυτοτελής επιβεβαίωση ελληνικής παρουσίας."
+  },
+  {
+    "ID": "S042",
+    "Title": "The Common Chanterelles (Cantharellus and Craterellus) — morphology and look-alikes",
+    "Organization": "University of Florida IFAS Extension",
+    "URL": "https://ask.ifas.ufl.edu/publication/PP369",
+    "Use in register": "Γενική μορφολογική διάκριση πτυχώσεων/ψευδοελασμάτων από πραγματικά ελάσματα και γενικά παραδείγματα συγχυτικών γενών. Η πηγή αφορά τη Φλόριντα και χρησιμοποιείται μόνο ως γενικό εκπαιδευτικό πλαίσιο, όχι ως απόδειξη ελληνικής παρουσίας.",
+    "License / rights": "Δεν επαναχρησιμοποιούνται εικόνες. Χρησιμοποιείται συνοπτική παράφραση με παραπομπή.",
+    "Validation level": "B for general morphology; not a Greek occurrence source."
+  },
+  {
+    "ID": "S043",
+    "Title": "Naturalis — Interactive Guide to Craterellus cornucopioides",
+    "Organization": "Naturalis Biodiversity Center",
+    "URL": "https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=100586",
+    "Use in register": "Γενική περιγραφή μορφολογίας του C. cornucopioides: βαθιά χοανοειδές/τρομπετόμορφο σώμα, γκριζοκάστανο έως μαύρο, κοίλος μίσχος, πτυχώσεις ή σχεδόν λεία κάτω επιφάνεια. Δεν αποτελεί ελληνικό δείγμα ή πηγή εποχικότητας Ελλάδας.",
+    "License / rights": "Δεν ενσωματώνονται φωτογραφίες χωρίς επαλήθευση άδειας· χρησιμοποιείται παραπομπή.",
+    "Validation level": "B for general species description; separate from Greek occurrence evidence."
+  },
+  {
+    "ID": "S044",
+    "Title": "ITIS — Cantharellaceae family record",
+    "Organization": "Integrated Taxonomic Information System (ITIS)",
+    "URL": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=623910",
+    "Use in register": "Επιβεβαιώνει το Cantharellaceae ως αποδεκτό family name στο ITIS (η εγγραφή έχει παλαιότερη ημερομηνία αναθεώρησης). Η οικογενειακή ταξινόμηση διαφέρει από την ιεραρχία Species Fungorum, η οποία τοποθετεί ορισμένα Cantharellus/Craterellus taxa στο Hydnaceae. Για την εφαρμογή το φίλτρο Cantharellaceae χρησιμοποιεί λειτουργική/ιστορική ομαδοποίηση και διατηρεί τη διαφωνία.",
+    "License / rights": "Χρήση taxonomic identifier και ονόματος ως δεδομένων· χωρίς αναπαραγωγή προστατευμένου περιεχομένου.",
+    "Validation level": "B — nomenclatural/taxonomic reference; classification may differ by database and requires curator review."
+  },
+  {
+    "ID": "S045",
+    "Title": "Μελέτη της μορφογένεσης μυκήτων του γένους Morchella (διδακτορική διατριβή)",
+    "Organization": "Αντώνιος Φιλιππούσης · Γεωπονικό Πανεπιστήμιο Αθηνών · Εθνικό Αρχείο Διδακτορικών Διατριβών / ΕΚΤ, 2003",
+    "URL": "https://www.didaktorika.gr/eadd/handle/10442/22057",
+    "Use in register": "Η δημόσια περίληψη αναφέρει επτά ιστορικά ονόματα από την Ελλάδα (M. rotunda, M. crassipes, M. vulgaris, M. esculenta, M. conica, M. elata, M. deliciosa), 33 στελέχη συνολικά (24 ελληνικής προέλευσης και 9 αλλοδαπής) και οικολογική μελέτη στην περιοχή Ορεστιάδας Έβρου. Περιγράφει φυτά/δέντρα που συνδέθηκαν με ασκοκάρπια, διαταραχές ενδιαιτήματος, εδαφικές και θερμοκρασιακές συνθήκες. Η ανοικτή περίληψη δεν αντιστοιχίζει voucher IDs ή ακριβείς τοποθεσίες ανά είδος.",
+    "License / rights": "Χρησιμοποιούνται συνοπτικά ερευνητικά ευρήματα και βιβλιογραφική αναφορά. Το πλήρες PDF απαιτεί δωρεάν εγγραφή και προστατεύεται από όρους χρήσης/πνευματικά δικαιώματα· δεν αναπαράγεται κείμενο ή εικόνα.",
+    "Validation level": "B — ελληνική διδακτορική έρευνα. Species-level voucher mapping και σύγχρονη πολυγονιδιακή επανεξέταση εκκρεμούν."
+  },
+  {
+    "ID": "S046",
+    "Title": "Morchella esculenta (L.) Pers. — ελληνική ειδική καρτέλα",
+    "Organization": "Μανιταρόφιλοι Ελλάδας · καρτέλα με πηγή τον Γ. Κωνσταντινίδη, Pezizales (αδημοσίευτο αρχείο)",
+    "URL": "https://www.mycohellas.gr/mch/viewarticle.asp?a=597",
+    "Use in register": "Δευτερογενής ελληνική καρτέλα με κωδικούς αρχείου, καρποφορία από μέσα Απριλίου έως αρχές Ιουνίου, ενδιαιτήματα (όχθες ποταμών, χορτώδεις θέσεις με πλατύφυλλα, λιβάδια, θαμνότοποι, παρυφές δασών) και περιγραφή κεφαλής. Δεν είναι δημοσιευμένο voucher dataset· οι κωδικοί δεν αντιμετωπίζονται ως επιβεβαιωμένοι αριθμοί ερμπαρίου.",
+    "License / rights": "Η σελίδα δηλώνει © / επιφύλαξη παντός δικαιώματος. Δεν αντιγράφονται εικόνες ή εκτενείς περιγραφές. Απαιτείται γραπτή άδεια για επαναχρησιμοποίηση φωτογραφιών.",
+    "Validation level": "C — ελληνική δευτερογενής ειδική καρτέλα, βασισμένη σε αδημοσίευτο αρχείο. Χρήσιμη για πεδία μορφολογίας/εποχικότητας με ρητή σήμανση πηγής."
+  },
+  {
+    "ID": "S047",
+    "Title": "Morchella crassipes (Vent.) Pers. — ελληνική ειδική καρτέλα",
+    "Organization": "Μανιταρόφιλοι Ελλάδας · καρτέλα με πηγή τον Γ. Κωνσταντινίδη, Pezizales - Πεζιζοειδή (αδημοσίευτο αρχείο)",
+    "URL": "https://www.mycohellas.gr/mch/viewarticle.asp?a=599",
+    "Use in register": "Δευτερογενής καρτέλα με περίοδο Απρίλιο–Μάιο, σκιερά δάση και καμένες θέσεις κυρίως στα ορεινά, και λεπτομερή περιγραφή κεφαλής/ποδιού. Η πηγή αναφέρει βρώση μετά από μαγείρεμα· αυτό δεν αποτελεί πιστοποίηση ασφαλούς παρασκευής. Η καρτέλα περιλαμβάνει τον όρο «βασιδιοσπόρια», ο οποίος δεν χρησιμοποιείται στο μητρώο επειδή Morchella είναι Ascomycota και παράγει ασκοσπόρια.",
+    "License / rights": "Η σελίδα δηλώνει © / επιφύλαξη παντός δικαιώματος. Δεν αντιγράφονται εικόνες ή εκτενείς περιγραφές. Απαιτείται γραπτή άδεια για επαναχρησιμοποίηση φωτογραφιών.",
+    "Validation level": "C — ελληνική δευτερογενής ειδική καρτέλα από αδημοσίευτο αρχείο· σημειώνεται ρητά η ορολογική ασυνέπεια της πηγής."
+  },
+  {
+    "ID": "S048",
+    "Title": "True morels (Morchella, Pezizales) of Europe and North America: multilocus phylogeny and unified taxonomy",
+    "Organization": "Richard et al. · Mycologia 107(2):359–382, 2015",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25550303/",
+    "Use in register": "Πολυγονιδιακή/φυλογενετική αναθεώρηση Morchella με RPB1, RPB2, TEF1, ITS και 28S. Αναφέρει 21 ευρωπαϊκά γενεαλογικά είδη, επτά κοινά μεταξύ Ευρώπης και Βόρειας Αμερικής, καθορισμό ονομάτων/τυποποιήσεων και σημειώνει ότι η ταυτότητα των M. elata και M. inamoena χρειάζεται περαιτέρω έρευνα· το όνομα M. conica κρίθηκε illegitimate.",
+    "License / rights": "Χρησιμοποιείται περίληψη/βιβλιογραφική παραπομπή και ταξινομικά συμπεράσματα. Δεν επαναχρησιμοποιούνται πίνακες ή εικόνες.",
+    "Validation level": "A/B — πρωτογενής πολυγονιδιακή ταξινομική αναθεώρηση για το γένος· δεν επαναταυτοποιεί τα ελληνικά δείγματα του 2003."
+  },
+  {
+    "ID": "S049",
+    "Title": "Warning on False or True Morels and Button Mushrooms with Potential Toxicity Linked to Hydrazinic Toxins: An Update",
+    "Organization": "Lagrange & Vernoux · Toxins 12(8):482, 2020 · PMCID PMC7472412",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7472412/",
+    "Use in register": "Τοξικολογική ανασκόπηση για true/false morels. Αναφέρει γαστρεντερικά περιστατικά μετά από ωμές ή ανεπαρκώς μαγειρεμένες true morels και παροδικό νευρολογικό σύνδρομο μετά από υψηλή κατανάλωση φρέσκων ή αποξηραμένων Morchella. Οι Gyromitra spp. είναι false morels εκτός Morchellaceae και περιέχουν gyromitrin· μπορεί να συγχυθούν με M. esculenta. Η ανασκόπηση επίσης προειδοποιεί για Verpa bohemica.",
+    "License / rights": "Open Access CC BY. Χρησιμοποιείται παράφραση με παραπομπή· δεν αντιγράφονται γραφήματα/εικόνες.",
+    "Validation level": "B — επιστημονική τοξικολογική ανασκόπηση. Δεν αποτελεί οδηγία ατομικής διατροφικής ασφάλειας ή συνταγή παρασκευής."
+  },
+  {
+    "ID": "S050",
+    "Title": "Species Fungorum / Index Fungorum — ονοματολογικά records και συνωνυμίες Morchella",
+    "Organization": "Royal Botanic Gardens, Kew · Species Fungorum / Index Fungorum",
+    "URL": "https://www.speciesfungorum.org/Names/Names.asp?strGenus=Morchella",
+    "Use in register": "Διασταύρωση τρεχουσών ονομασιών και συνωνύμων για M. esculenta, M. rotunda, M. conica, M. crassipes, M. vulgaris, M. deliciosa, M. purpurascens, M. semilibera, M. exuberans, M. galilaea και M. steppicola. Οι ιστορικές ελληνικές ονομασίες διατηρούνται στο crosswalk· η ονοματολογική συνωνυμία δεν αποδεικνύει από μόνη της τη βιολογική ταυτότητα παλαιού ελληνικού δείγματος.",
+    "License / rights": "Χρησιμοποιούνται επιστημονικά ονόματα, ονοματολογικές σχέσεις και σύνδεσμοι ως δεδομένα τεκμηρίωσης. Δεν αναπαράγεται προστατευμένο κείμενο ή εικόνα.",
+    "Validation level": "A — εξειδικευμένες ονοματολογικές βάσεις. Η σύγχρονη φυλογενετική ερμηνεία διαβάζεται μαζί με την πρωτογενή αναθεώρηση του 2015."
+  },
+  {
+    "ID": "S051",
+    "Title": "The genus Lepiota (Basidiomycota) in the mountainous region of Agrapha",
+    "Organization": "Delivorias P., Z. Gonou-Zagou & E. Kapsanaki-Gotsi · 32nd Scientific Conference of the Hellenic Association for Biological Sciences, 2010",
+    "URL": "https://www.eebe.gr/wp-content/uploads/2022/12/2010Karpenisi.pdf",
+    "Use in register": "Πρωτογενής ελληνική ανακοίνωση: 41 δείγματα Lepiota από την ορεινή περιοχή Αγράφων (Νότια Πίνδος), 11 taxa, κατάθεση όλων των εξετασμένων δειγμάτων στο ATHU–M. Τέσσερα taxa νέες αναφορές στην ελληνική επιστημονική βιβλιογραφία: L. forquignonii, L. lilacea, L. subgracilis, L. subincarnata. Δεν παρατίθενται ατομικοί κωδικοί ερμπαρίου ανά είδος.",
+    "License / rights": "Χρησιμοποιούνται συνοπτικά ευρήματα και επιστημονικές ονομασίες με πλήρη αναφορά. Δεν αντιγράφονται εικόνες ή εκτενές κείμενο.",
+    "Validation level": "B — ελληνική πρωτογενής ανακοίνωση με δείγματα ATHU–M· χωρίς ατομικά voucher IDs στο διαθέσιμο abstract."
+  },
+  {
+    "ID": "S052",
+    "Title": "Macrolepiota procera var. procera — ελληνική ειδική καρτέλα",
+    "Organization": "Μανιταρόφιλοι Ελλάδας · αρχείο Agaricales του Γ. Κωνσταντινίδη",
+    "URL": "https://www.mycohellas.gr/mch/viewarticle.asp?a=336",
+    "Use in register": "Δευτερογενής ελληνική καρτέλα: Μάιος–Νοέμβριος (σποραδικά Ιανουάριος), δάση/παρυφές/δρόμοι/ξέφωτα/βοσκότοποι/θαμνώνες, μεγάλο καπέλο με ομόκεντρα λέπια, διπλό δαχτυλίδι, ψηλός μίσχος με τεθλασμένες ζώνες. Η YPEN 2019 τη συμπεριλαμβάνει στον κατάλογο δημοφιλών εδώδιμων μακρομυκήτων, χωρίς να πιστοποιεί την ταυτότητα κάθε συλλογής.",
+    "License / rights": "Η ιστοσελίδα έχει επιφύλαξη δικαιωμάτων· δεν ενσωματώνονται εικόνες ή εκτενείς περιγραφές.",
+    "Validation level": "B/C — ελληνική ειδική δευτερογενής καρτέλα και εθνική τεχνική αναφορά· όχι δημόσιο voucher dataset."
+  },
+  {
+    "ID": "S053",
+    "Title": "Chlorophyllum molybdites — ελληνική ειδική καρτέλα",
+    "Organization": "Μανιταρόφιλοι Ελλάδας · αρχείο Agaricales του Γ. Κωνσταντινίδη",
+    "URL": "https://www.mycohellas.gr/mch/viewarticle.asp?a=1874",
+    "Use in register": "Δευτερογενής ελληνική καρτέλα: αναφέρεται ως σπάνιο στην Ελλάδα/Ευρώπη και τοξικό, με καρποφορία καλοκαίρι–φθινόπωρο σε τεχνητά αρδευόμενους χλοοτάπητες, πάρκα, κήπους και θερμές ανθρωπογενείς θέσεις. Αναφέρει επαναλαμβανόμενη παρατήρηση, χωρίς δημόσιο voucher/συντεταγμένες.",
+    "License / rights": "Η ιστοσελίδα έχει επιφύλαξη δικαιωμάτων· δεν επαναχρησιμοποιείται φωτογραφία ή εκτενές κείμενο.",
+    "Validation level": "C — ελληνική ειδική καρτέλα βασισμένη σε αδημοσίευτες σημειώσεις/παρατηρήσεις."
+  },
+  {
+    "ID": "S054",
+    "Title": "Agaricus arvensis — ελληνική ειδική καρτέλα",
+    "Organization": "Μανιταρόφιλοι Ελλάδας · αρχείο Agaricales του Γ. Κωνσταντινίδη",
+    "URL": "https://www.mycohellas.gr/mch/viewarticle.asp?a=835",
+    "Use in register": "Δευτερογενής ελληνική καρτέλα: Απρίλιος–Νοέμβριος σε γρασίδι, λιβάδια, βοσκοτόπια, πάρκα και παρυφές δασών, συχνά σε εδάφη πλούσια σε χούμο/κοπριά. Παρέχει μορφολογικά στοιχεία και παλαιότερα συνώνυμα. Η ένταξη στον κατάλογο YPEN είναι αναφορά συλλεκτικού ενδιαφέροντος, όχι πιστοποίηση ασφάλειας.",
+    "License / rights": "Η ιστοσελίδα έχει επιφύλαξη δικαιωμάτων· δεν επαναχρησιμοποιούνται εικόνες ή εκτενείς περιγραφές.",
+    "Validation level": "C — δευτερογενής ελληνική ειδική καρτέλα."
+  },
+  {
+    "ID": "S055",
+    "Title": "Agaricus xanthodermus — ελληνική ειδική καρτέλα",
+    "Organization": "Μανιταρόφιλοι Ελλάδας · αρχείο Agaricales του Γ. Κωνσταντινίδη",
+    "URL": "https://www.mycohellas.gr/mch/viewarticle.asp?a=1690",
+    "Use in register": "Δευτερογενής ελληνική καρτέλα: έντονο κιτρίνισμα στην περιφέρεια καπέλου και βάση μίσχου, οσμή φαινόλης/ιωδίου, ελεύθερα ελάσματα που σκουραίνουν καφέ, Απρίλιος–Δεκέμβριος. Διασταυρώνεται με YPEN 2019 και χημική μελέτη απλών φαινολών.",
+    "License / rights": "Δεν επαναχρησιμοποιούνται εικόνες ή εκτενή κείμενα χωρίς άδεια.",
+    "Validation level": "B/C — ελληνική ειδική καρτέλα· τοξικολογική χημεία διασταυρωμένη με δημοσίευση."
+  },
+  {
+    "ID": "S056",
+    "Title": "Lepiota subincarnata — ελληνική ειδική καρτέλα",
+    "Organization": "Μανιταρόφιλοι Ελλάδας · αρχείο Agaricales του Γ. Κωνσταντινίδη",
+    "URL": "https://www.mycohellas.gr/mch/viewarticle.asp?a=1064",
+    "Use in register": "Δευτερογενής ελληνική καρτέλα: μικρό καπέλο 2–5(6) cm με ρόδινα/ροδοκάστανα λέπια, Οκτώβριος–Δεκέμβριος, δάση κωνοφόρων/πάρκα/κήποι/κοπρισμένες χορτώδεις θέσεις. Η ανίχνευση α- και γ-αμανιτίνης τεκμηριώνεται ανεξάρτητα από Sarawi et al. (2022).",
+    "License / rights": "Δεν επαναχρησιμοποιούνται φωτογραφίες ή εκτενές κείμενο χωρίς άδεια.",
+    "Validation level": "C για μορφολογία/οικολογία· A για ανίχνευση αματοξινών στη δημοσίευση Sarawi et al. (2022)."
+  },
+  {
+    "ID": "S057",
+    "Title": "Lepiota brunneoincarnata — ελληνική ειδική καρτέλα",
+    "Organization": "Μανιταρόφιλοι Ελλάδας · αρχείο Agaricales του Γ. Κωνσταντινίδη",
+    "URL": "https://www.mycohellas.gr/mch/viewarticle.asp?a=1042",
+    "Use in register": "Δευτερογενής ελληνική καρτέλα: μικρό καπέλο με πορφυρά/πορφυροκάστανα λέπια και χορτώδεις θέσεις σε παρυφές δασών/δρόμων, πάρκα/κήπους. Ο υψηλός κίνδυνος διασταυρώνεται με κλινικές αναφορές και χημική ανίχνευση α- και β-αμανιτίνης.",
+    "License / rights": "Δεν επαναχρησιμοποιούνται φωτογραφίες ή εκτενές κείμενο χωρίς άδεια.",
+    "Validation level": "C για μορφολογία/οικολογία· A για χημική και κλινική τοξικολογική τεκμηρίωση."
+  },
+  {
+    "ID": "S058",
+    "Title": "Lepiota castanea — ελληνική ειδική καρτέλα",
+    "Organization": "Μανιταρόφιλοι Ελλάδας · αρχείο Agaricales του Γ. Κωνσταντινίδη",
+    "URL": "https://www.mycohellas.gr/mch/viewarticle.asp?a=1041",
+    "Use in register": "Δευτερογενής ελληνική καρτέλα: μικρό κοκκινοκάστανο/καφεπορτοκαλί λεπιδωτό καπέλο, δάση και θαμνώνες σε υγρά εδάφη. Η πηγή αποδίδει υψηλό κίνδυνο, αλλά χημική μελέτη σε τουρκικά δείγματα δεν ανίχνευσε αματοξίνες/φαλλοτοξίνες. Το YPEN 2019 την καταγράφει στον πίνακα δηλητηριωδών· δεν εξάγεται συμπέρασμα ασφάλειας.",
+    "License / rights": "Δεν επαναχρησιμοποιούνται φωτογραφίες ή εκτενές κείμενο χωρίς άδεια.",
+    "Validation level": "B — YPEN 2019 / Agrafa 2010; C — ελληνική ειδική καρτέλα; A/B — ανάλυση τουρκικών δειγμάτων."
+  },
+  {
+    "ID": "S059",
+    "Title": "Lepiota helveola — ελληνική ειδική καρτέλα",
+    "Organization": "Μανιταρόφιλοι Ελλάδας · αρχείο Agaricales του Γ. Κωνσταντινίδη",
+    "URL": "https://www.mycohellas.gr/mch/viewarticle.asp?a=1068",
+    "Use in register": "Δευτερογενής ελληνική καρτέλα: μικρό καπέλο με καστανοβιολετιά/κρασάτα λέπια σε κρεμ-ρόδινο υπόστρωμα, χορτώδεις αμμώδεις θέσεις, λιβάδια/βοσκοτόπια/πάρκα/κήποι σε θερμά κλίματα. YPEN 2019 τη συμπεριλαμβάνει στα δηλητηριώδη· το NCBI Bookshelf την αναφέρει σε κατάλογο αματοξινοπαραγωγών Lepiota.",
+    "License / rights": "Δεν επαναχρησιμοποιούνται φωτογραφίες ή εκτενές κείμενο χωρίς άδεια.",
+    "Validation level": "B/C — εθνική τεχνική προειδοποίηση και δευτερογενής καρτέλα· γενική τοξικολογική τεκμηρίωση NCBI."
+  },
+  {
+    "ID": "S060",
+    "Title": "Species Fungorum — ευρετήριο ονομάτων του γένους Lepiota",
+    "Organization": "Royal Botanic Gardens, Kew · Species Fungorum",
+    "URL": "https://www.speciesfungorum.org/Names/Names.asp?strGenus=Lepiota",
+    "Use in register": "Έλεγχος ονομάτων/συνωνύμων και ταξινομικών τοποθετήσεων του γένους. Πολλά Lepiota taxa εμφανίζονται στη Verrucosporaceae· δεν αποτελεί απόδειξη ελληνικής παρουσίας.",
+    "License / rights": "Χρήση επιστημονικών ονομάτων και taxonomic parent ως δεδομένων τεκμηρίωσης, χωρίς αντιγραφή κειμένου/εικόνων.",
+    "Validation level": "A — εξειδικευμένη ονοματολογική βάση."
+  },
+  {
+    "ID": "S061",
+    "Title": "Index Fungorum — ταξινομική θέση του γένους Lepiota",
+    "Organization": "Index Fungorum",
+    "URL": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=17938",
+    "Use in register": "Το genus record τοποθετεί σήμερα το γένος Lepiota στη Verrucosporaceae. Η ελληνική ανακοίνωση του 2010 χρησιμοποιεί την παλαιότερη/ευρύτερη οικογενειακή έννοια Agaricaceae.",
+    "License / rights": "Χρήση ονοματολογικής θέσης και συνδέσμου μόνο.",
+    "Validation level": "A — ονοματολογικό/taxonomic database record."
+  },
+  {
+    "ID": "S062",
+    "Title": "Phylogeny of Verrucosporaceae: taxonomic novelties in Cystolepiota and Lepiota from China",
+    "Organization": "Zhou X.-Y. & Bau T. · IMA Fungus 17:e207486, 2026",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13675725/",
+    "Use in register": "Πολυγονιδιακή αναθεώρηση με nrITS, nrLSU, rpb2 και tef1-α, η οποία υποστηρίζει τη μονοφυλία Verrucosporaceae και περιλαμβάνει τα γένη Lepiota και Echinoderma. Βασίζεται σε κινεζικό υλικό· χρησιμοποιείται για την οικογενειακή έννοια, όχι ως απόδειξη ελληνικής παρουσίας.",
+    "License / rights": "Open Access· χρήση σύνοψης ταξινομικών ευρημάτων με παραπομπή, όχι αναπαραγωγή εικόνων/πινάκων.",
+    "Validation level": "A — πρόσφατη πολυγονιδιακή φυλογενετική εργασία· όχι ελληνικό dataset."
+  },
+  {
+    "ID": "S063",
+    "Title": "Occurrence and chemotaxonomical analysis of amatoxins in Lepiota spp.",
+    "Organization": "Sarawi S. et al. · Phytochemistry 195:113069, 2022",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34965486/",
+    "Use in register": "UHPLC-QTOF-MS/MS ανάλυση 16 ειδών από 48 δείγματα. Ανιχνεύθηκαν α-/γ-αμανιτίνη στο L. subincarnata και α-αμανιτίνη/αμανιναμίδη στο L. brunneoincarnata. Δεν ανιχνεύθηκαν αματοξίνες σε εξετασμένα δείγματα L. aspera, L. castanea, L. clypeolaria, L. cristata, L. erminea, L. lilacea και L. pseudolilacea μεταξύ άλλων. Μη ανίχνευση σε περιορισμένα δείγματα δεν αποδεικνύει ασφάλεια.",
+    "License / rights": "Χρησιμοποιείται περίληψη/συμπέρασμα με αναφορά· όχι αναπαραγωγή πινάκων/εικόνων.",
+    "Validation level": "A — πρωτογενής χημική/χημειοταξινομική μελέτη."
+  },
+  {
+    "ID": "S064",
+    "Title": "A field-based investigation of simple phenol variation in Australian Agaricus xanthodermus",
+    "Organization": "PubMed PMID 34494944, 2021",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34494944/",
+    "Use in register": "Μετρά phenol, hydroquinone και catechol σε A. xanthodermus και αναφέρει μεταβλητότητα ανά ιστό, ωρίμανση και υπόστρωμα. Η μελέτη δεν περιλαμβάνει ελληνικά δείγματα.",
+    "License / rights": "Χρήση βιβλιογραφικής περίληψης και σύντομης ερμηνείας με παραπομπή.",
+    "Validation level": "A — πρωτογενής χημική μελέτη· δείγματα Αυστραλίας."
+  },
+  {
+    "ID": "S065",
+    "Title": "Mushroom poisoning by Chlorophyllum molybdites in the Midwest United States: cases and review",
+    "Organization": "PubMed PMID 1406900, 1992",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1406900/",
+    "Use in register": "Κλινική σειρά/ανασκόπηση δηλητηριάσεων από C. molybdites, με κυρίαρχη γαστρεντερική συμπτωματολογία και νοσηλείες σε ορισμένα περιστατικά. Δεν αποτελεί ελληνική καταγραφή.",
+    "License / rights": "Χρήση περίληψης και βιβλιογραφικής παραπομπής.",
+    "Validation level": "A/B — κλινική σειρά περιστατικών/ανασκόπηση· όχι ελληνικό υλικό."
+  },
+  {
+    "ID": "S066",
+    "Title": "Amatoxin Mushroom Toxicity",
+    "Organization": "NCBI Bookshelf / StatPearls",
+    "URL": "https://www.ncbi.nlm.nih.gov/books/NBK431052/",
+    "Use in register": "Κλινικό/τοξικολογικό κεφάλαιο που παραθέτει μεταξύ των αματοξινοπαραγωγών Lepiota τα L. helveola, L. subincarnata και L. brunneoincarnata. Δεν είναι ελληνική καταγραφή ή ανάλυση τοπικού δείγματος.",
+    "License / rights": "Βιβλιογραφική αναφορά και σύντομη παράφραση.",
+    "Validation level": "B — κλινικό/τοξικολογικό εκπαιδευτικό κεφάλαιο με παραπομπές."
+  },
+  {
+    "ID": "S067",
+    "Title": "Index Fungorum — Agaricus sylvicola (Vittad.) Peck (orthographic variant record as “silvicola”)",
+    "Organization": "Index Fungorum / Royal Botanic Gardens, Kew",
+    "URL": "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=546340",
+    "Use in register": "Resolves the YPEN 2019 spelling Agaricus silvicola to the current accepted name Agaricus sylvicola; current name field is maintained as sylvicola.",
+    "License / rights": "Taxonomic nomenclatural metadata; cite source.",
+    "Validation level": "Primary nomenclatural registry record"
+  },
+  {
+    "ID": "S068",
+    "Title": "Index Fungorum — Agaricus silvaticus Schaeff. (orthographic variant record; current name Agaricus sylvaticus)",
+    "Organization": "Index Fungorum / Royal Botanic Gardens, Kew",
+    "URL": "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=244265",
+    "Use in register": "Resolves the Greek index spelling Agaricus silvaticus as an orthographic variant/current name Agaricus sylvaticus; keeps one accepted taxon plus a source-spelling crosswalk.",
+    "License / rights": "Taxonomic nomenclatural metadata; cite source.",
+    "Validation level": "Primary nomenclatural registry record"
+  }
+]

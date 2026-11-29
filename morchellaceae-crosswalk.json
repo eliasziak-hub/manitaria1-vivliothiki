@@ -1,0 +1,37 @@
+[
+  {
+    "Source name / historical label": "Morchella rotunda (Pers.) Boud.",
+    "Modern nomenclatural treatment": "Morchella esculenta (L.) Pers. — synonym/older combination in Species Fungorum.",
+    "Greek evidence": "Listed among seven Greek Morchella names in Filippousis (2003); species-level voucher unavailable in public abstract.",
+    "Decision in register": "Preserved as historical Greek name under the M. esculenta crosswalk; not counted as a separate currently accepted taxon.",
+    "Source IDs": "S045; S050"
+  },
+  {
+    "Source name / historical label": "Morchella conica Pers. (Greek record 2003)",
+    "Modern nomenclatural treatment": "Species Fungorum synonymy lists M. conica under M. esculenta; Richard et al. (2015) describe the name as illegitimate.",
+    "Greek evidence": "Listed among seven Greek names in the 2003 thesis; the open abstract does not provide specimens or sequence-based re-identification.",
+    "Decision in register": "Retained as legacy usage; no specimen-level reassignment to M. esculenta until original Greek material is re-examined.",
+    "Source IDs": "S045; S048; S050"
+  },
+  {
+    "Source name / historical label": "Morchella elata Fr.",
+    "Modern nomenclatural treatment": "Species Fungorum maintains the nomenclatural record; Richard et al. (2015) state that its identity requires further research.",
+    "Greek evidence": "Listed in the 2003 Greek survey; no species-specific voucher/sequence mapping in the open abstract.",
+    "Decision in register": "Keep the historical name, flag species concept unresolved, and request DNA/typification-based review before a definitive accepted species assignment.",
+    "Source IDs": "S045; S048; S050"
+  },
+  {
+    "Source name / historical label": "Morchella elata var. purpurascens Krombh. ex Boud.",
+    "Modern nomenclatural treatment": "Morchella purpurascens (Krombh. ex Boud.) Jacquet. — current name in Species Fungorum.",
+    "Greek evidence": "Only a name in the Greek specialist index was found; no specific published Greek voucher/locality was found in the reviewed primary literature.",
+    "Decision in register": "Preserve the indexed name as a candidate; use M. purpurascens for current nomenclatural field, but do not claim confirmed Greek presence.",
+    "Source IDs": "S002; S050"
+  },
+  {
+    "Source name / historical label": "Mitrophora semilibera (DC.) Lév.",
+    "Modern nomenclatural treatment": "Morchella semilibera DC. — Species Fungorum gives this as current name for Mitrophora semilibera.",
+    "Greek evidence": "Present in the Greek specialist index only in the reviewed sources; no primary Greek voucher/locality located.",
+    "Decision in register": "Classify in Morchellaceae; keep the historic genus combination as source name, use Morchella semilibera as nomenclatural current name, Greek occurrence pending.",
+    "Source IDs": "S002; S050"
+  }
+]

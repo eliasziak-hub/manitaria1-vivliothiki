@@ -1,0 +1,83 @@
+[
+  {
+    "Source/old name": "Lepiota (traditional Agaricaceae placement)",
+    "Current/working placement": "Verrucosporaceae (genus Lepiota)",
+    "Decision": "Keep inside the historical Agaricaceae review cohort; Family field set to Verrucosporaceae",
+    "Evidence": "2010 Agrafa abstract uses Agaricaceae; Species Fungorum/Index Fungorum and Zhou & Bau 2026 place Lepiota in Verrucosporaceae.",
+    "Caveat": "The UI filter is a historical/functional review cohort, not a claim that current taxonomy places all included genera in Agaricaceae.",
+    "Last checked": "2026-11-29",
+    "Source IDs": "S051; S060; S061; S062; S063"
+  },
+  {
+    "Source/old name": "Lepiota aspera (Pers.) Quél.",
+    "Current/working placement": "Echinoderma asperum (Pers.) Bon",
+    "Decision": "Keep historical Greek source name; current accepted-name field points to Echinoderma asperum",
+    "Evidence": "Index Fungorum record 257505; Zhou & Bau 2026 include Echinoderma within Verrucosporaceae.",
+    "Caveat": "Nomenclatural mapping only; no molecular re-examination of Greek ATHU–M specimen.",
+    "Last checked": "2026-11-29",
+    "Source IDs": "S051; S060; S061; S062; S063"
+  },
+  {
+    "Source/old name": "Lepiota christata (printed in YPEN 2019 Table 7)",
+    "Current/working placement": "Lepiota cristata",
+    "Decision": "Normalize to L. cristata while preserving original YPEN spelling",
+    "Evidence": "Agrafa 2010 paper lists L. cristata; YPEN Table 7 printed string appears typographic.",
+    "Caveat": "Check original typeset table/possible erratum; not a new taxon.",
+    "Last checked": "2026-11-29",
+    "Source IDs": "S051; S060; S061; S062; S063"
+  },
+  {
+    "Source/old name": "Agaricus campestris var. campestris (YPEN 2019 Table 2)",
+    "Current/working placement": "Agaricus campestris (existing master-register row)",
+    "Decision": "Keep variety wording in nomenclatural note; no separate ID",
+    "Evidence": "YPEN national technical report, Table 2.",
+    "Caveat": "Taxonomic rank and accepted nomenclature require separate check.",
+    "Last checked": "2026-11-29",
+    "Source IDs": "S010; S051"
+  },
+  {
+    "Source/old name": "Agaricus silvicola (YPEN 2019 Table 2)",
+    "Current/working placement": "Agaricus sylvicola (Vittad.) Peck — accepted/current name",
+    "Decision": "Resolve orthographic variant to the accepted name Agaricus sylvicola; keep the exact YPEN spelling in the source-name field. Do not create a second taxon.",
+    "Evidence": "Index Fungorum RecordID 546340 marks “Agaricus silvicola” as an orthographic variant record and gives current name Agaricus sylvicola (Vittad.) Peck; YPEN 2019 Table 2 supplies the source spelling.",
+    "Caveat": "Nomenclatural equivalence is resolved; the YPEN entry still lacks a species-specific voucher/location/date.",
+    "Last checked": "2026-11-29",
+    "Source IDs": "S010; S067"
+  },
+  {
+    "Source/old name": "Agaricus sylvaticus (YPEN 2019 Table 2) / Agaricus silvaticus (Greek index)",
+    "Current/working placement": "Agaricus sylvaticus Schaeff. — accepted/current name",
+    "Decision": "Resolve “Agaricus silvaticus” in the Greek index as an orthographic variant of Agaricus sylvaticus; retain the YPEN current spelling and do not count a separate accepted taxon.",
+    "Evidence": "Index Fungorum RecordID 244265 marks Agaricus silvaticus as an orthographic variant record with current name Agaricus sylvaticus Schaeff.; YPEN 2019 Table 2 uses Agaricus sylvaticus.",
+    "Caveat": "The nomenclatural spelling is resolved, but YPEN does not map a particular voucher or locality to this entry.",
+    "Last checked": "2026-11-29",
+    "Source IDs": "S001; S010; S068"
+  },
+  {
+    "Source/old name": "Macrolepiota rhacodes (historical combination)",
+    "Current/working placement": "Chlorophyllum rhacodes",
+    "Decision": "Use Chlorophyllum rhacodes as current name when encountered",
+    "Evidence": "Species Fungorum nomenclatural records and current use in master register.",
+    "Caveat": "Do not conflate C. rhacodes with C. brunneum; lookalikes matter for field safety.",
+    "Last checked": "2026-11-29",
+    "Source IDs": "S010; S051"
+  },
+  {
+    "Source/old name": "Lepiota subincarnata / L. brunneoincarnata",
+    "Current/working placement": "Two distinct taxa",
+    "Decision": "Retain both; amatoxins confirmed separately in chemical study",
+    "Evidence": "Sarawi et al. 2022 UHPLC-QTOF-MS/MS; YPEN 2019 warning list.",
+    "Caveat": "No inference that all Lepiota species contain amatoxins.",
+    "Last checked": "2026-11-29",
+    "Source IDs": "S051; S060; S061; S062; S063"
+  },
+  {
+    "Source/old name": "Lepiota castanea / cristata / clypeolaria / erminea / lilacea / pseudolilacea",
+    "Current/working placement": "Names retained; limited chemical results recorded",
+    "Decision": "Record no amatoxins detected in specific tested samples in Sarawi et al. 2022",
+    "Evidence": "Sarawi et al. 2022 chemotaxonomic analysis.",
+    "Caveat": "No detection in study material is not a declaration of food safety and does not exclude other toxins or geographic variation.",
+    "Last checked": "2026-11-29",
+    "Source IDs": "S051; S060; S061; S062; S063"
+  }
+]
