@@ -1,24 +1,23 @@
 # ACAM Darwin Core Archive importer
 
-Offline, reproducible importer for the ACAM dataset's Darwin Core Archive (DwC-A). It reads the ZIP supplied by the user; it does not download data, geocode localities, infer elevations, or convert author-private voucher labels into institutional accessions.
+Offline importer for the ACAM Darwin Core Archive. It parses the Occurrence core and the declared Multimedia, MeasurementOrFact and DNADerivedData extensions in `meta.xml`.
 
 ## Run
-
-\`\`\`bash
+```bash
 python tools/import_acam_dwca.py /path/to/acam-dwca.zip --out-dir build/acam
-\`\`\`
+```
 
 Outputs:
-- \`acam-occurrences.json\` — normalized Darwin Core fields plus verbatim \`sourceFields\`, archive/row provenance, SHA-256 and validation issues.
-- \`acam-occurrences.csv\` — flat export.
-- \`acam-import-report.json\` — archive checksum, row counts, coordinate coverage and validation summary.
+- `acam-occurrences.json` — Occurrence core with original source fields, source-file/row provenance and linked extension rows.
+- `acam-occurrences.csv` — normalized flat occurrence export.
+- `acam-occurrences.geojson` — map-ready point features where source coordinates are present.
+- `acam-media.csv`, `acam-measurements.csv`, `acam-dna_data.csv` — separate extension exports.
+- `acam-import-report.json` — archive SHA-256, row counts, extension orphan count and coordinate coverage.
 
-The parser reads the Occurrence core specified by \`meta.xml\`. It does not merge Identification or Multimedia extension rows. Missing or partial coordinates remain null. Institution/collection/catalogue fields are preserved exactly as provided by ACAM.
+The extension join uses the core's `dwc:id` value (the source `ID` column) and each extension's `dwc:coreid`. Missing coordinates and uncertainty remain null. The importer does not infer elevations, georeference text-only localities, or rewrite specimen catalogue numbers.
 
 ## Tests
-
-\`\`\`bash
+```bash
 python -m unittest discover -s tests -v
-\`\`\`
-
-Tests generate synthetic Darwin Core Archives. They test parser behavior only and are not ACAM occurrence data.
+```
+Tests build synthetic archives and verify extension joins, null handling, orphan reporting and export outputs. Synthetic fixtures are not source archive records.
