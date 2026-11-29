@@ -36,16 +36,16 @@ class ImportTests(unittest.TestCase):
         path = Path(folder) / "acam.zip"
         with zipfile.ZipFile(path, "w") as archive:
             archive.writestr("meta.xml", META)
-            archive.writestr("occurrence.txt", "ID\\toccurrenceID\\tbasisOfRecord\\tscientificName\\teventDate\\tdecimalLatitude\\tdecimalLongitude\\tcoordinateUncertaintyInMeters\\tcatalogNumber\\n" + occurrence_rows)
-            archive.writestr("media.txt", "Core ID\\ttype\\tidentifier\\n" + media_rows)
+            archive.writestr("occurrence.txt", "ID\toccurrenceID\tbasisOfRecord\tscientificName\teventDate\tdecimalLatitude\tdecimalLongitude\tcoordinateUncertaintyInMeters\tcatalogNumber\n" + occurrence_rows)
+            archive.writestr("media.txt", "Core ID\ttype\tidentifier\n" + media_rows)
         return path
 
     def test_reads_occurrence_and_links_extension_by_core_id(self):
         with tempfile.TemporaryDirectory() as folder:
             path = self.make_archive(
                 folder,
-                "SPE1\\tACAM:1\\tPreservedSpecimen\\tBoletus edulis\\t2022-10-11\\t39.1\\t22.2\\t100\\tACAM-F-1\\n",
-                "SPE1\\tImage\\thttps://example.org/a.jpg\\n"
+                "SPE1\tACAM:1\tPreservedSpecimen\tBoletus edulis\t2022-10-11\t39.1\t22.2\t100\tACAM-F-1\n",
+                "SPE1\tImage\thttps://example.org/a.jpg\n"
             )
             result = parse_archive(str(path))
             rec = result["records"][0]
@@ -62,8 +62,8 @@ class ImportTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             path = self.make_archive(
                 folder,
-                "SPE2\\tACAM:2\\tPreservedSpecimen\\tRussula sp.\\t2020\\t\\t\\t\\tACAM-F-2\\n",
-                "SPE-NOT-FOUND\\tImage\\thttps://example.org/orphan.jpg\\n"
+                "SPE2\tACAM:2\tPreservedSpecimen\tRussula sp.\t2020\t\t\t\tACAM-F-2\n",
+                "SPE-NOT-FOUND\tImage\thttps://example.org/orphan.jpg\n"
             )
             result = parse_archive(str(path))
             rec = result["records"][0]
@@ -76,8 +76,8 @@ class ImportTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             path = self.make_archive(
                 folder,
-                "SPE3\\tACAM:3\\tPreservedSpecimen\\tRussula sp.\\t2020\\t38.0\\t23.0\\t\\tACAM-F-3\\n",
-                "SPE3\\tImage\\thttps://example.org/image.jpg\\n"
+                "SPE3\tACAM:3\tPreservedSpecimen\tRussula sp.\t2020\t38.0\t23.0\t\tACAM-F-3\n",
+                "SPE3\tImage\thttps://example.org/image.jpg\n"
             )
             result = parse_archive(str(path))
             out = Path(folder) / "out"
