@@ -37,7 +37,7 @@ class ImportTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             path = self.make_archive(
                 folder,
-                "ACAM:1\\tPreservedSpecimen\\tBoletus edulis\\t2022-10-11\\tGR\\t39.1\\t22.2\\t100\\tACAM-F-1\\n"
+                "ACAM:1\tPreservedSpecimen\tBoletus edulis\t2022-10-11\tGR\t39.1\t22.2\t100\tACAM-F-1\n"
             )
             result = parse_archive(str(path))
             rec = result["records"][0]
@@ -51,7 +51,7 @@ class ImportTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             path = self.make_archive(
                 folder,
-                "ACAM:2\\tPreservedSpecimen\\tRussula sp.\\t2020\\tGR\\t\\t\\t\\tACAM-F-2\\n"
+                "ACAM:2\tPreservedSpecimen\tRussula sp.\t2020\tGR\t\t\t\tACAM-F-2\n"
             )
             rec = parse_archive(str(path))["records"][0]
             self.assertIsNone(rec["decimalLatitude"])
@@ -62,7 +62,7 @@ class ImportTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             path = self.make_archive(
                 folder,
-                "ACAM:3\\tPreservedSpecimen\\tRussula sp.\\t2020\\tGR\\t\\t\\t\\tACAM-F-3\\n"
+                "ACAM:3\tPreservedSpecimen\tRussula sp.\t2020\tGR\t\t\t\tACAM-F-3\n"
             )
             result = parse_archive(str(path))
             out = Path(folder) / "out"
