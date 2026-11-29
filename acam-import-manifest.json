@@ -9,7 +9,7 @@
   "hostingPlatform": "PlutoF Biodiversity Platform / IPT",
   "downloadStatus": "archive_not_retrieved",
   "importedOccurrenceCount": 0,
-  "statusNote": "Importer and synthetic-archive tests are included in this branch. The real ACAM DwC-A ZIP has not been retrieved or parsed, so the real imported occurrence count remains 0.",
+  "statusNote": "Importer is checked in and all three synthetic-archive CI tests passed. The real ACAM DwC-A ZIP has not been retrieved or parsed, so the real imported occurrence count remains 0.",
   "requiredImportSteps": [
     "Retrieve the DwC-A ZIP and preserve original bytes with retrieval timestamp and checksum.",
     "Inspect meta.xml and extensions to identify occurrence core.",
@@ -24,6 +24,12 @@
     "tests": "tests/test_import_acam_dwca.py",
     "instructions": "tools/README-ACAM.md",
     "parserTestsPassed": 3,
-    "parserTestData": "synthetic archives only; not ACAM source records"
+    "parserTestData": "synthetic archives only; not ACAM source records",
+    "parserTestsStatus": "passed_in_github_actions",
+    "successfulCiCommit": "d5048bc0af3dd9b95f785f1322a15d3afcd837b0",
+    "successfulCiRunIds": [
+      46294540316,
+      46294535508
+    ]
   }
 }
