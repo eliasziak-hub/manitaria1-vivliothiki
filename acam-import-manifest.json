@@ -7,9 +7,9 @@
   "gbifDatasetUrl": "https://www.gbif.org/dataset/6b625ef7-24d6-471b-9f97-b88e43b4b367",
   "darwinCoreArchiveUrl": "https://s3.hpc.ut.ee/plutof-public/original/3259fcad-fa36-4d5f-ad74-772f7916dc44.zip",
   "hostingPlatform": "PlutoF Biodiversity Platform / IPT",
-  "downloadStatus": "archive_not_retrieved",
-  "importedOccurrenceCount": 0,
-  "statusNote": "Importer is checked in and all three synthetic-archive CI tests passed. The real ACAM DwC-A ZIP has not been retrieved or parsed, so the real imported occurrence count remains 0.",
+  "downloadStatus": "uploaded_archive_parsed",
+  "importedOccurrenceCount": 43,
+  "statusNote": "The user-supplied gbif_dwca.zip was parsed successfully. 43 ACAM Occurrence core rows and 214 linked extension rows (134 Multimedia, 45 MeasurementOrFact, 35 DNADerivedData) were validated and exported. The repository includes a compact 43-record occurrence index; the downloadable RC2 package contains the full raw fields and extension data.",
   "requiredImportSteps": [
     "Retrieve the DwC-A ZIP and preserve original bytes with retrieval timestamp and checksum.",
     "Inspect meta.xml and extensions to identify occurrence core.",
@@ -23,13 +23,47 @@
     "script": "tools/import_acam_dwca.py",
     "tests": "tests/test_import_acam_dwca.py",
     "instructions": "tools/README-ACAM.md",
-    "parserTestsPassed": 3,
-    "parserTestData": "synthetic archives only; not ACAM source records",
     "parserTestsStatus": "passed_in_github_actions",
-    "successfulCiCommit": "d5048bc0af3dd9b95f785f1322a15d3afcd837b0",
-    "successfulCiRunIds": [
-      46294540316,
-      46294535508
-    ]
-  }
+    "note": "The repository importer was unit-tested on synthetic fixtures; the uploaded production DwC-A archive was parsed in the release build workflow and its output is in the RC2 data package."
+  },
+  "sourceArchiveFilename": "gbif_dwca.zip (user-uploaded archive)",
+  "sourceArchiveSha256": "ed2875d746afb329d381d10830234fd9578906be51b8100e5198bca182cfedce",
+  "sourceArchiveSizeBytes": 17991,
+  "importedUniqueTaxonCount": 23,
+  "importedMediaCount": 134,
+  "importedMeasurementCount": 45,
+  "importedDNARecordCount": 35,
+  "recordsWithCoordinates": 43,
+  "recordsWithCoordinateUncertainty": 8,
+  "recordsWithoutCoordinateUncertainty": 35,
+  "recordsWithElevation": 0,
+  "recordsWithIdentificationQualifier": {
+    "Correct": 30,
+    "Dubious": 2,
+    "not_supplied": 11
+  },
+  "countryCodeMissingCount": 43,
+  "institutionCodeMissingCount": 43,
+  "collectionCode": "ACAM",
+  "datasetNameInOccurrenceCore": "Citizens for FunDive",
+  "recordsWithMedia": 40,
+  "recordsWithMeasurements": 16,
+  "recordsWithDNAData": 35,
+  "extensionOrphanRows": 0,
+  "importedAtUtc": "2026-11-29T18:25:28Z",
+  "dataFiles": {
+    "occurrenceIndex": "data/acam-occurrences-index.json",
+    "normalizedWorkbook": "GR_Fungi_Atlas_v1_3_0_RC2_ACAM.xlsx (downloadable RC2 package)",
+    "fullJsonAndExtensions": "GR_Fungi_Atlas_v1_3_0_RC2_ACAM_Data_Package.zip (downloadable RC2 package)"
+  },
+  "qualityNotes": [
+    "All 43 Occurrence rows are PreservedSpecimen and have coordinate pairs with geodeticDatum WGS84.",
+    "coordinateUncertaintyInMeters is supplied for 8 rows and blank for 35; no missing uncertainty values were estimated.",
+    "No elevation term/value exists in the Occurrence core and the MeasurementOrFact extension has no elevation measurements.",
+    "country is Greece in all rows; countryCode is blank in all 43.",
+    "collectionCode is ACAM; institutionCode is blank in all 43.",
+    "Identification qualifier: Correct 30, Dubious 2, blank 11; source values retained.",
+    "All 134 media extension rows specify CC BY-SA 4.0; EML dataset metadata links to CC BY 4.0.",
+    "All 214 extension rows link to a source core ID; no orphan rows."
+  ]
 }
