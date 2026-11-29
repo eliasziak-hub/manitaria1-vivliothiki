@@ -1,28 +1,27 @@
 # GR-Fungi Atlas 1.3.0-rc1 — data release candidate
 
-This branch is a review candidate for the scientific data layer. It does not publish to Cloudflare Pages and does not change the default branch.
+## Included data
+- The RC1 workbook and the 20-record Darwin Core export from the current main dataset are included in this branch.
+- The seven Greek first-record taxa from Polemis et al. (2023) remain a separate taxon-evidence resource, not event-level occurrence records. Their taxonomy/authorship notes are preserved.
+- The 2016 paper's article-body title is used for the citation. The different heading printed in the volume contents page for the same page span is documented in sources.json for auditability.
+- Published author/private fungarium labels are preserved as collection labels and are not represented as institutional accession numbers.
+- No coordinates, elevation values, or locality centroids are fabricated; missing values remain null.
 
-## Existing verified baseline
-- 35 taxa and 20 occurrence rows are present in `GR_Fungi_Atlas_v1_2.xlsx`.
-- 18 collection labels are cited across the 20 rows; these include author/private fungarium labels and are not represented as institutional accession numbers.
-- The 2023 paper's seven national first-record taxa are taxon-level evidence only until event-level locality/date/voucher details are extracted from the full paper.
-- Existing locality-only records remain G0; no town/island centroid coordinates or elevations are fabricated.
+## ACAM import
+- Dataset: Agricultural University of Athens Mycological Collections (ACAM).
+- GBIF dataset key: 6b625ef7-24d6-471b-9f97-b88e43b4b367.
+- DOI: 10.15468/fqkbkf.
+- Offline importer: tools/import_acam_dwca.py.
+- Instructions: tools/README-ACAM.md.
+- Tests: tests/test_import_acam_dwca.py.
+- GitHub Actions ran the three synthetic-archive tests successfully on the RC1 branch.
+- **Real ACAM occurrence rows imported: 0.** The actual DwC-A ZIP has not yet been retrieved and parsed. Synthetic test archives are not ACAM data.
 
-## Added in this RC1 branch
-- Updated `sources.json` with expanded source-level notes for the 2016, 2023 and 2024 papers and explicit ACAM archive/import status.
-- `acam-import-manifest.json`: ACAM dataset metadata and a controlled DwC-A import protocol. Imported ACAM occurrence count is 0.
-- `taxon-evidence-2023.json`: seven 2023 taxa separated from event-level observations.
-- A downloadable Excel RC1 workbook and data-package ZIP are supplied with the release candidate outside this repository branch.
-
-## ACAM gate
-Dataset: https://www.gbif.org/dataset/6b625ef7-24d6-471b-9f97-b88e43b4b367  
-DOI: 10.15468/fqkbkf  
-DwC-A endpoint: https://s3.hpc.ut.ee/plutof-public/original/3259fcad-fa36-4d5f-ad74-772f7916dc44.zip
-
-The archive bytes have not yet been parsed. Do not claim any individual ACAM occurrence, catalog number or coordinate until the archive has been downloaded, parsed and validated.
-
-## Important deployment limitation
-The repository contains data files and workbooks but does not contain the website application source (`index.html`, `app.js`, `styles.css`). Therefore this PR cannot by itself deploy the 1.3.0 web interface to Cloudflare Pages. The site source or its deployment package must be added to the workflow before a full web release.
+## Validation and release state
+- The importer reads the Occurrence core specified by meta.xml and preserves original source fields, source-file/row provenance and archive SHA-256.
+- The importer does not georeference text localities or reinterpret private voucher labels.
+- Cloudflare Pages branch preview deployment succeeded. This is a data-layer release candidate, not evidence that a new application interface has been implemented or that the production site has changed.
+- PR #1 remains a draft pending review and the real ACAM archive import.
 
 ## Primary sources
 - Kaounas et al. (2016), *Seven interesting basidiomycetes recorded in Greece for the first time*, Mycologia Montenegrina XIX:97–112. https://www.sbco.fr/pdf/MycolMontenXIX.pdf
